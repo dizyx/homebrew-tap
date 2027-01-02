@@ -1,6 +1,6 @@
 cask "nockerl-voice" do
-  version "1.0.24"
-  sha256 "696bc9d346d46eeaabc3e0cae31091bf2e7696e1f2507d456a1fe34e6de77668"
+  version "1.0.25"
+  sha256 "752da5e6413e369daed920525e45be332f8745da604da990bc3852c278fae4af"
 
   # The app bundle is named "Nockerl Voice.app" but the DMG deliberately is not. A space in
   # the filename becomes %20 in this URL and in the Sparkle appcast enclosure that every
